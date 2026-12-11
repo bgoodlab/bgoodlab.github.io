@@ -6,6 +6,8 @@ classes: wide
 
 \*=co-first authors, †=corresponding authors, ☯=undergraduate author
 
+1. Lopez, J.A., B. Raach, K.C. Huang†, and B.H. Good†. Predicting bacterial population crashes during phage therapy. <a href="https://www.biorxiv.org/content/10.64898/2026.12.03.771180">biorXiv 2026.12.03.771180</a> (2026).
+
 1. Liu, Z. and B.H. Good. Recombination shapes the dynamics of selective constraint in global populations of human gut bacteria. *PLoS Biology* 24(10): e3004052 (2026). 
 
 1. McEnany, J.D. and B.H. Good. Rapid evolution can select for fitness tradeoffs in fluctuating environments. <a href="https://www.biorxiv.org/content/10.64898/2026.09.01.748641v1">biorXiv 2026.09.01.748641</a> (2026).
